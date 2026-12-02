@@ -1,0 +1,17 @@
+# Node.js
+**/node_modules/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# Sensitive files
+.env
+.env.*
+!.env.example

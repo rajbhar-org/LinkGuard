@@ -1,0 +1,16 @@
+{
+  "name": "linkguard-openai-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "^4.36.0"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  }
+}

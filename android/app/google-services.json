@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "496836448034",
+    "project_id": "linkguard-b18a5",
+    "storage_bucket": "linkguard-b18a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496836448034:android:e5f1402be0834ace3f9f7b",
+        "android_client_info": {
+          "package_name": "com.example.linkguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChEvvRKQbRdcfJtLK77k9yCVa2HRdrtoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
